@@ -1,0 +1,40 @@
+kubernetes is a container orchestration platform 
+docker is a container platform
+
+container is ephimeral in nature
+container has limitations such as single host, auto scaling, auto healing, enterprise support etc.
+
+k8s will solve these problems with its cluster nature and works on master and worker node architecture.
+
+-- single host: if the resources like memory/CPU is not enough to enough to run all containers. the container will die. k8s will solve this by placing the container in another node which has availbe resources.
+-- auto scale: if there is an increase in load k8s will spin up few more containers to meet the requirements.. K8s has a term called replica set for auto scaling.
+-- auto heal: if the container down or came near to down the k8s will spin up the exact same container to perform the operations.
+-- enterprise supoort: k8s will provide the enterprise standards like loadbalancing, firewall, api gateways etc.
+
+k8s Architecture
+k8s pod has 3 components
+-- container runtime: it will allow k8s to run containers in its environment
+-- kubelet: is responsible for running the pod and communicate with master node if it has any error/failure.
+-- kube-proxy: will provide netwoking, IP address and loadbalancing.
+
+Master node
+-- API serverv is a component that exposes k8s to outside world
+-- Scheduler: is reponsible to scheduling the pod and resources in k8s
+API server will decide the task and scheduler will implement the task.
+-- etcd: is a key value store. it has entire k8s cluster data. it is used to restore the cluster with etcd backup data.
+-- controller Manager: will manages the scaling using replica sets.
+-- cloud control manager: is used to manage the resources on the cloud. it provides the machanism to get resources from clooud provider to run the k8s.
+
+kubectl is a cli for k8s 
+
+what is a POD
+POD is a smallest deployable unit in k8s, representing a group of one or more containers that share resources and specifications.
+single container pod
+multi container pod
+
+multi container pod is used to share the network and storage of different containers in same pod
+
+k8s Deployment and replicasets
+:wq
+
+

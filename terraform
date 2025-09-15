@@ -1,0 +1,14 @@
+this is terraform notes
+learned about
+terraform modules
+provider
+resurce
+state file
+lock file
+backend state
+dynamodb lock
+connection block
+executive block
+local and remote exec 
+hcp vault
+workspaces

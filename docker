@@ -1,0 +1,38 @@
+docker daemon - manages docker objects
+docker client - used to interact with docker API
+docker desktop - 
+docker registries - registry is a place to store images
+docker file - it is a file to create an image by writing instructions
+images
+dockerhub
+the runtime environment of docker is called dockershim
+docker contains
+--base image
+--sys dependencies
+--app
+--lib
+
+
+to create a docker image
+--write docker file
+--submit the file to docker engine
+--docker engine will create a docker image
+--we can use the image to create container
+
+
+lifecycle
+write file-conver to image-deploy image to container
+>>docker buld  >>docker run
+
+
+docker engine is a single point of failure
+
+--multistage builds - we can import binaries from another docker file
+
+network types
+- brige net
+- host net 
+- overlay net
+
+we can isolate the net in docker with custom bridge net
+
