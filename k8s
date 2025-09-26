@@ -35,6 +35,3 @@ multi container pod
 multi container pod is used to share the network and storage of different containers in same pod
 
 k8s Deployment and replicasets
-:wq
-
-
