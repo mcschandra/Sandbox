@@ -1,0 +1,40 @@
+1.What is the difference between an IAM User, Group, and Role?
+Ans:
+IAM User: A person or application that can authenticate with AWS using credentials (username/password or access keys).
+IAM Group: A collection of IAM users. Permissions assigned to the group are inherited by its users.
+IAM Role: An IAM entity that you can assume, often by AWS services or other IAM users to gain temporary access to AWS resources
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+2.What is a policy in IAM?
+Ans: A policy is a document that defines permissions. It can be attached to a user, group, or role and specifies what actions are allowed or denied on which resources.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+3.What is AWS CloudTrail?
+Ans: AWS CloudTrail is a service that enables governance, compliance, and operational and risk auditing by logging AWS API calls. CloudTrail captures all API calls for AWS services, including IAM, EC2, and Lambda.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+4.What is the difference between CloudWatch and CloudTrail?
+Ans: CloudTrail: logs API calls and user activities across AWS services.
+CloudWatch: is a monitoring service that tracks metrics, logs, and alarms to provide operational visibility into AWS resources.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+5.How do you store CloudTrail logs?
+Ans:CloudTrail logs can be stored in an S3 bucket. You can configure the CloudTrail trail to deliver logs to an S3 bucket, enabling long-term storage, archiving, or analysis.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+6.What is AWS Lambda?
+Ans: AWS Lambda is a serverless compute service that lets you run code without provisioning or managing servers. You only pay for the compute time your code uses when it is executed.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+7.What is the execution role in Lambda?
+Ans: The execution role in Lambda is an IAM role that grants the Lambda function permissions to interact with other AWS services and resources.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+8.What are the key components of EventBridge?
+Ans: Key components of EventBridge are:
+Event Sources: Where the events originate (e.g., AWS services, custom applications).
+Event Bus: The bus that routes events from sources to targets.
+Rules: Define how events are filtered and routed to specific targets.
+Targets: Services or functions that process the events (e.g., Lambda, SNS, SQS).
+------------------------------------------------------------------------------------------------------------------------------------------------------------9.What is Amazon EventBridge?
+Ans: Amazon EventBridge is a serverless event bus service that enables you to build event-driven applications. It allows you to connect different AWS services, applications, and resources by passing events between them.
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+10.How would you use IAM, Lambda, and EventBridge together in a serverless application?
+Ans: You can use IAM to create a role for your Lambda function, granting it permission to access necessary resources. EventBridge can be used to trigger the Lambda function in response to specific events, such as changes in other AWS services or custom events. Lambda can then perform the required business logic or resource interaction.
+
+
+
+
