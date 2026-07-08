@@ -11,6 +11,8 @@ USER_DATA_DIR = "./wp_edge_session" # Stores your WhatsApp login session specifi
 
 # Dynamic detection for Microsoft Edge on Windows
 EDGE_PATH = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+# Dynamic detection for chrome on windows x64 - dont change variable name
+# EDGE_PATH = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
 async def send_reminders():
     if not os.path.exists(XL_FILE):
@@ -76,7 +78,8 @@ async def send_reminders():
 
                 if not phone:
                     continue
-
+                    
+                #change the below message line as per your convinience.
                 message = f"Hello {Name}, {Date} ఇచ్చిన {Amount} ఇప్పటికీ {Duration}, వడ్డీ {Interest} మొత్తం {Total} అయినది | దయచేసి వీలు ఉన్నప్పుడు చెల్లించ గలరు. ఇది testing  కోసం చేస్తున్న ignore చేయండి. money ఇచ్చిన తీసుకుంటా 😅"
                 encoded_msg = urllib.parse.quote(message)
                 chat_url = f"https://web.whatsapp.com/send?phone={phone}&text={encoded_msg}"
