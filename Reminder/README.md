@@ -1,6 +1,6 @@
-# WhatsApp Reminder Bot
+# WhatsApp Reminder Automation
 
-An automated reminder bot that sends WhatsApp messages directly from an Excel spreadsheet using Playwright and Microsoft Edge.
+An automated reminder that sends WhatsApp messages directly from an Excel spreadsheet using Playwright and Microsoft Edge.
 
 ## Overview
 
@@ -43,7 +43,7 @@ This project allows you to send bulk reminders to WhatsApp contacts by reading c
      - **E**: Duration
      - **F**: Interest
      - **G**: Total
-     - **H**: Phone (WhatsApp phone number with country code, e.g., `+1234567890`)
+     - **H**: Phone (WhatsApp phone number with country code. dont insert + symbol in country code, e.g., `911234567890`)
 
 ## Configuration
 
@@ -79,9 +79,8 @@ By default, the script uses **Microsoft Edge**. To use **Google Chrome** instead
    - The example uses Telugu language; modify as needed
 
 ## Files
-
-- **`whatsapp_reminder_bot.py`**: Main bot script (recommended)
-- **`whatsapp_reminder.py`**: Alternative version (identical to main bot)
+- **`whatsapp_reminder.py`**: Main file
+- **`reminders.xlsx`**: excel file with data
 
 ## How It Works
 
@@ -97,8 +96,8 @@ By default, the script uses **Microsoft Edge**. To use **Google Chrome** instead
 
 | Date | Name | Amount | Duration | Interest | Total | Phone |
 |------|------|--------|----------|----------|-------|-------|
-| 2024-01-15 | John | 5000 | 12 months | 500 | 5500 | +919876543210 |
-| 2024-01-20 | Sarah | 10000 | 6 months | 800 | 10800 | +918765432109 |
+| 2024-01-15 | John | 5000 | 12 months | 500 | 5500 | 919876543210 |
+| 2024-01-20 | Sarah | 10000 | 6 months | 800 | 10800 | 918765432109 |
 
 ## Important Notes
 
