@@ -1,6 +1,72 @@
-git is a version control system which tracks changes to code and files in it.
-github is a platform to host repositories and make developers to collab and work on project.
 
-this is a duplicate data
 
-this is a time test
+1. Introduction: What is Git & Git vs. GitHub
+
+Git is a local, distributed Version Control System (VCS) created by Linus Torvalds [00:03:01]. It tracks changes in any file type (code, images, text) over time, keeping a complete history and allowing you to roll back to previous versions [00:01:09].
+Git vs. GitHub:
+Git: The tool running locally on your computer that tracks file changes [00:04:05].
+GitHub: A cloud-based hosting service acting as a central server where teams store, collaborate on, and merge code [00:04:30].
+Analogy: Git is the coffee, and GitHub is the coffee shop serving it [00:00:46].
+
+2. Git Architecture & The 3-Stage Workflow
+Git tracks your files across three local states before syncing with the cloud [00:05:52]:
+
+Working Directory: The actual folder where you edit, add, or delete project files [00:06:18].
+Staging Area: An intermediate phase where you select and review changes before committing them [00:06:48].
+Local Repository: The .git directory on your machine where commits are permanently saved [00:07:02].
+Remote Repository: The central server (e.g., GitHub) hosted in the cloud for collaboration [00:08:41].
+
+3. Setup & Initializing Repositories
+Initial Configuration
+Before committing for the first time, you must set your global identity [00:32:30]:
+
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+Starting a Repository
+Initialize Locally:
+git init
+Creates a hidden .git folder in your project directory [00:14:46].
+Clone Remote Repository:
+git clone <repository_url>
+Downloads a cloud repo onto your machine with full history [00:18:39].
+4. Essential Git Commands
+Action	Command	Explanation	Video Citation
+Check Status	git status	Displays modified, staged, or untracked files [00:20:22]	[00:20:22]
+Stage Changes	git add . or git add -A	Moves all changes in current directory to staging [00:23:41]	[00:23:41]
+Commit Changes	git commit -m "message"	Saves staged changes into local repo with a message [00:31:36]	[00:31:36]
+View History	git log --oneline	Shows compact commit history with short commit IDs [00:40:36]	[00:40:36]
+Compare Changes	git diff <commit1> <commit2>	Highlights differences between two commit states [00:55:11]	[00:55:11]
+5. File Operations & Undoing Changes
+Removing Files (git rm):
+git rm <file>: Deletes the file physically and stages the deletion [00:35:28].
+git rm --cached <file>: Untracks the file from Git while keeping it locally [00:38:12].
+Restoring Files (git restore):
+git restore <file>: Discards local uncommitted modifications [01:02:07].
+git restore --staged <file>: Unstages files without losing working edits [01:02:41].
+Stashing Work (git stash):
+Temporarily shelves uncommitted work so you can switch branches cleanly [01:03:52].
+git stash pop: Restores the stashed work and deletes it from stash list [01:05:29].
+git stash apply: Restores the stashed work while retaining a copy in stash [01:06:05].
+Reset vs. Revert:
+git reset --hard: Moves HEAD back and discards subsequent commits/changes [00:36:52].
+git revert <commit_id>: Safely undoes a past commit by creating a new commit [01:09:48].
+6. Branching, Merging & Rebasing
+Branch Operations:
+git branch                 # List branches [00:43:08]
+git branch <branch_name>   # Create new branch [00:43:20]
+git checkout <branch_name> # Switch to branch [00:43:53]
+Merging: Combines changes from one branch into another [00:42:41].
+git checkout main
+git merge feature_branch   # Merges feature_branch into main [00:47:18]
+Merge Conflicts: Occurs when two branches edit the same line differently [00:47:40]. You must open the conflicting file, resolve conflict markers (<<<<<<<, =======, >>>>>>>), save, stage, and commit [00:50:11].
+Rebase vs. Merge:
+git rebase main: Applies your feature branch commits on top of the latest main commit, producing a clean linear history [01:13:14].
+7. Remote Collaboration & GitHub Workflows
+Pushing & Pulling:
+git push origin <branch_name>: Uploads local branch commits to GitHub [00:57:25].
+git fetch: Downloads remote updates without modifying working files [00:56:34].
+git pull: Downloads and immediately merges remote changes into working directory (git pull = git fetch + git merge) [00:57:04].
+Pull Requests (PRs):
+A formal request on GitHub asking team members to review branch changes before merging into main [01:16:55].
+Allows line-by-line review, discussion, and automated status checks prior to merging [01:19:03]. YouTube video views will be stored in your YouTube History, and your data will be stored and used by YouTube according to its Terms of Service
+ 
