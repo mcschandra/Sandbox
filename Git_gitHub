@@ -29,6 +29,7 @@ Creates a hidden .git folder in your project directory [00:14:46].
 Clone Remote Repository:
 git clone <repository_url>
 Downloads a cloud repo onto your machine with full history [00:18:39].
+
 4. Essential Git Commands
 Action	Command	Explanation	Video Citation
 Check Status	git status	Displays modified, staged, or untracked files [00:20:22]	[00:20:22]
@@ -36,6 +37,7 @@ Stage Changes	git add . or git add -A	Moves all changes in current directory to 
 Commit Changes	git commit -m "message"	Saves staged changes into local repo with a message [00:31:36]	[00:31:36]
 View History	git log --oneline	Shows compact commit history with short commit IDs [00:40:36]	[00:40:36]
 Compare Changes	git diff <commit1> <commit2>	Highlights differences between two commit states [00:55:11]	[00:55:11]
+
 5. File Operations & Undoing Changes
 Removing Files (git rm):
 git rm <file>: Deletes the file physically and stages the deletion [00:35:28].
