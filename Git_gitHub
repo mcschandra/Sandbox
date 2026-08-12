@@ -52,6 +52,7 @@ git stash apply: Restores the stashed work while retaining a copy in stash [01:0
 Reset vs. Revert:
 git reset --hard: Moves HEAD back and discards subsequent commits/changes [00:36:52].
 git revert <commit_id>: Safely undoes a past commit by creating a new commit [01:09:48].
+
 6. Branching, Merging & Rebasing
 Branch Operations:
 git branch                 # List branches [00:43:08]
