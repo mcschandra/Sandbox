@@ -64,6 +64,7 @@ git merge feature_branch   # Merges feature_branch into main [00:47:18]
 Merge Conflicts: Occurs when two branches edit the same line differently [00:47:40]. You must open the conflicting file, resolve conflict markers (<<<<<<<, =======, >>>>>>>), save, stage, and commit [00:50:11].
 Rebase vs. Merge:
 git rebase main: Applies your feature branch commits on top of the latest main commit, producing a clean linear history [01:13:14].
+
 7. Remote Collaboration & GitHub Workflows
 Pushing & Pulling:
 git push origin <branch_name>: Uploads local branch commits to GitHub [00:57:25].
