@@ -1,0 +1,5 @@
+How Battery Percentages Work: The 100% reading doesn't mean the battery holds its original "design capacity". Lithium-ion batteries degrade with each charge cycle. The percentage is actually based on its "usable capacity" (the maximum power the battery can currently hold). A severely degraded battery might have only 50% of its original capacity left but will still show "100%" when it's fully charged to that lower limit.
+
+How to Check Your Battery Health: You can generate a detailed diagnostic by opening the Command Prompt in Windows and typing powercfg /batteryreport. This creates a file that shows your battery's original design capacity versus its current full charge capacity.
+
+Built-in Diagnostics: You can also check battery health through the computer's BIOS diagnostics (by pressing F12 on Dell or Escape on HP laptops during startup). In the video's case, the Dell diagnostics showed a "permanent failure."
